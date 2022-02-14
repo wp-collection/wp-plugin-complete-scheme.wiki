@@ -16,5 +16,5 @@ It's important to understand immediately that everything you see is free but ...
 
 In addiction of all, remember to red the [licence](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/LICENSE) .
 
-Having said how much ... let's [start having fun](01.en.understand-the-project.md)!
+Having said how much ... let's [start having fun](01.en.understand-the-project)!
 
