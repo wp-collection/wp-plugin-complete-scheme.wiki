@@ -1,4 +1,4 @@
-- [**Home**](./wiki,en/wiki.en/00-home-hello.md)
-- [**Understand the project**](./wiki.en/01-understand-the-project.md)
-- [**Gutenberg Editor**](./wiki.en/02-the-gutenberg-editor-area.md)
-- [**Expand Richtext**](./wiki.en/03-expand-richtext.md)
+- [**Home**](00.en.home.md)
+- [**Understand the project**](01.en.understand-the-project.md)
+- [**Gutenberg Editor**](02.en.the-gutenberg-editor-area.md)
+- [**Expand Richtext**](03.en.expand-richtext.md)
