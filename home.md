@@ -1,4 +1,10 @@
- ⚠️WARNING: IT'S ALL UNDER COSTRUCTION
+ Do you like this project? Good! Remember to encourage us in this: <b>click on the ★ above this page and follow</b>
+
+---
+
+⚠️WARNING: IT'S ALL UNDER COSTRUCTION
+
+---
 
 # Hello! Welcome in this wiki docs
 
