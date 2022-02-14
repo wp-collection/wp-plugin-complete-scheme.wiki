@@ -1,6 +1,6 @@
 ⚠️WARNING: IT'S ALL UNDER COSTRUCTION
 
-# Hello! Welcome in this wiki docs
+# Helloooo! Welcome in this wiki docs
 
 ---
 
@@ -11,5 +11,4 @@ It's important to understand immediately that everything you see is free but ...
 In addiction of all, remember to red the [licence](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/LICENSE) .
 
 Having said how much ... let's [start having fun](./01-understand-the-project.md)!
-
 
