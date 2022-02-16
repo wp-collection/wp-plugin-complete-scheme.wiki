@@ -29,8 +29,8 @@ first of all... what is this?
 - Make new plugin pages
 - Create,Read, Update,Delete data in Wp DB for manipulate all options
 - Set new custom blocks whit customizable prototyper
-- Add Thems supports
-- expand all possible snippets whit your idea...
+- Add Themes supports snippets
+- Expand all possible snippets whit your idea...
 
 
 
