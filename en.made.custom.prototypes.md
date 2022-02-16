@@ -49,16 +49,16 @@ Move it into prototyper switch:
 ```js
 case 'hideshow' :
 
-    var visibility = params.status?'none':'block'
-
     return __ ( 'div', _blockdata({
                 className:'my-box-hide-show',
-                style:{ 'display':visibility },
-                onClick: () => params.setStatus(!!params.status)
+                style:{ 'display': params.status?'none':'block'},
+                onClick: () => params.update(!!params.status)
            }),nested) 
 ```
 
-> *Yep! we not repeated "wp-block-prototyped"... because it's another prototype! ;)*
+***Yep! we not repeated "wp-block-prototyped"... because it's another prototype and all prototype is nestable! ;)***
+
+The status is now passed by click, and we can mod it when we need.  Update is a simple invented intermediary function.
 
 Now we preview a final block construction :
 
@@ -81,7 +81,7 @@ recordblock(
 
                 make( 'hideshow', {
                     status : attributes.box_status,
-                    setStatus: data => attributes.setAttribute({box_status:data})
+                    update: data => attributes.setAttribute({box_status:data})
                 }, 'helloooo' )
 
             ])
@@ -99,3 +99,5 @@ recordblock(
 
     });
 ```
+
+all done! (or you want expand it with an icon? it's your turn.)
