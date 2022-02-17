@@ -1,7 +1,9 @@
 <br>
 <details>
 <summary>
-📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)
+
+### 📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)
+
 </summary>>
 
 - [Home](home)
