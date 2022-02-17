@@ -4,7 +4,7 @@
 📦 1.0-beta ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">🗁</a>
 </b></summary><section><br>
 
-- [Home](../archivie/hello)
+- [Home](../archivie/[1.0.beta][home])
 - [Understand the project](../archivie/understand-the-project/)
 - [Gutenberg Editor](../archivie/gutenberg-editor-area)
   - [Prototyper elements list](../archivie/prototype-elements-list)
