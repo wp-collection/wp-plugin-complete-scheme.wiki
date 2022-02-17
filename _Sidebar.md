@@ -1,6 +1,6 @@
 <br>
-
-<details><summary btn>V.1.0</summary><section>
+<details>
+  </br>
 
 - [**Home**](home)
 - [**Understand the project**](./01.en.understand-the-project)
@@ -9,7 +9,7 @@
   - [**Made custom prototypes**](./en.made.custom.prototypes)
 - [**Expand Richtext**](./03.en.expand-richtext)
 
-</section></details>
+</details>
 
 ---
 
