@@ -1,8 +1,7 @@
-[%collapsible]
+<div>
 ====
-TEST
 ====
-
+</div>
 
 - [**Home**](home)
 
