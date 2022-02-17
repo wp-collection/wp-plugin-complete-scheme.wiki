@@ -1,8 +1,8 @@
 <br>
 
-<details> <summary> <b>
-📦v 1.0 -beta <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">✱</a>
-</b></summary> <section><hr>
+## 📦v 1.0 -beta <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">✱</a>
+
+<details><br><section>
 
 - [Home](home)
 - [Understand the project](./01.en.understand-the-project)
