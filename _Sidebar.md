@@ -1,7 +1,7 @@
 <br>
 
 <details><summary><b>
-📦 1.0-beta <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">»</a>
+📦 1.0-beta ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">🗁</a>
 </b></summary><section><br>
 
 - [Home](home)
@@ -16,7 +16,7 @@
 ---
 
 <details><summary><b>
-⚠️ unstable <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">»</a>
+⚠ unstable ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">🗁</a>
 </b></summary><section><br>
 
 Info coming soon...
