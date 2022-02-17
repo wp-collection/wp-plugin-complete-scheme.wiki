@@ -1,16 +1,5 @@
-<div>
-<ul class="m-0 p-0 list-style-none" data-filterable-type="substring" >
-	<li class="Box-row">
-	<details class="details-reset">
-		<summary>TEST</summary>
-		<div>
-			<a href="./test/test">test</a>
+<details><summary>V.1.0</summary> <section>
 
-		</div>
-	</details>
-	</li>
-</ul>
-</div>
 
 - [**Home**](home)
 
@@ -22,6 +11,16 @@
   - [**Made custom prototypes**](./en.made.custom.prototypes)
 
 - [**Expand Richtext**](./03.en.expand-richtext)
+
+</section></details>
+<hr>
+
+<details><summary>UNSTABLE</summary> <section>
+
+coming soon...
+
+</section></details>
+<hr>
 
 [test](./test/test)
 
