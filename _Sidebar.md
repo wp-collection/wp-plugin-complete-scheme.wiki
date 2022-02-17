@@ -1,9 +1,8 @@
 <br>
 <details>
-
+<summary>
 📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)
-
-<br>
+</summary>>
 
 - [Home](home)
 - [Understand the project](./01.en.understand-the-project)
@@ -17,10 +16,9 @@
 ---
 
 <details>
-
+<summary>
 UNSTABLE
-
-<br>
+</summary>
 
 coming soon...
 
