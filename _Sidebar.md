@@ -1,10 +1,8 @@
 <br>
-<details>
-<summary> <b>
 
-📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta) 
-
-</b></summary>>
+<details> <summary> <b>
+📦 V.1.0-beta <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">✱</a>
+</b></summary> <section>
 
 - [Home](home)
 - [Understand the project](./01.en.understand-the-project)
@@ -13,12 +11,13 @@
   - [Made custom prototypes](./en.made.custom.prototypes)
 - [Expand Richtext](./03.en.expand-richtext)
 
-</details>
+</section></details>
 
 ---
 
-<details>
-<summary>
+<details> <summary> <b>
+📦 V.1.0-beta <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">*</a>
+</b></summary> <section>
 UNSTABLE
 </summary>
 
