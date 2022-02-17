@@ -16,7 +16,7 @@
 
 ---
 
-<details><summary>UNSTABLE</summary> <section>
+<details><blockquote>UNSTABLE</blockquote> <section>
 
 coming soon...
 
