@@ -1,9 +1,9 @@
 <br>
-<details> <blockquote>
+<details> <b>
 
-**📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)**
+📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)
 
-</blockquote>
+</b>
 
 - [Home](home)
 - [Understand the project](./01.en.understand-the-project)
@@ -16,7 +16,7 @@
 
 ---
 
-<details><blockquote>UNSTABLE</blockquote> <section>
+<details><b>UNSTABLE</b> <section>
 
 coming soon...
 
