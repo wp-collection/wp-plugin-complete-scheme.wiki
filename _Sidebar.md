@@ -1,10 +1,10 @@
 <br>
 <details>
-<summary>
+<summary> <b>
 
-### 📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta)
+📦 V.1.0-beta [*](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta) 
 
-</summary>>
+</b></summary>>
 
 - [Home](home)
 - [Understand the project](./01.en.understand-the-project)
