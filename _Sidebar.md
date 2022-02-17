@@ -5,11 +5,11 @@
 </b></summary><section><br>
 
 - [Home](./v-1-0-beta/hello)
-- [Understand the project](./assets/v-1-0-beta/understand-the-project)
-- [Gutenberg Editor](./assets/v-1-0-beta/gutenberg-editor-area)
-  - [Prototyper elements list](./assets/v-1-0-beta/prototype-elements-list)
-  - [Made custom prototypes](./assets/v-1-0-beta/made-custom-prototypes)
-- [Expand Richtext](./assets/v-1-0-beta/expand-richtext)
+- [Understand the project](./v-1-0-beta/understand-the-project/)
+- [Gutenberg Editor](./v-1-0-beta/gutenberg-editor-area)
+  - [Prototyper elements list](./v-1-0-beta/prototype-elements-list)
+  - [Made custom prototypes](./v-1-0-beta/made-custom-prototypes)
+- [Expand Richtext](./v-1-0-beta/expand-richtext)
 
 </section></details>
 
