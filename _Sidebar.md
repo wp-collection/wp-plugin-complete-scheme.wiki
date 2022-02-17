@@ -1,6 +1,6 @@
 <br>
 
-<details btn><summary>V.1.0</summary><section>
+<details><summary btn>V.1.0</summary><section>
 
 - [**Home**](home)
 - [**Understand the project**](./01.en.understand-the-project)
