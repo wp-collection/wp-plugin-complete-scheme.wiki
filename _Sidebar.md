@@ -8,7 +8,7 @@
 - [Understand the project](./v-1-0-beta/understand-the-project)
 - [Gutenberg Editor](./v-1-0-beta/gutenberg-editor-area)
   - [Prototyper elements list](./v-1-0-beta/prototype-elements-list)
-  - [Made custom prototypes](./v-1-0-beta/en-made-custom-prototypes)
+  - [Made custom prototypes](./v-1-0-beta/made-custom-prototypes)
 - [Expand Richtext](./v-1-0-beta/expand-richtext)
 
 </section></details>
