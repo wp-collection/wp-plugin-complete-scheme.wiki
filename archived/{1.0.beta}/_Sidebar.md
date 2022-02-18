@@ -13,4 +13,3 @@
   - [Made custom prototypes](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-made-custom-prototypes)
 - [Expand Richtext](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-expand-richtext)
 
----

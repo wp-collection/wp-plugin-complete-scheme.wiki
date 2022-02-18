@@ -15,8 +15,6 @@
   - [Made custom prototypes]({unstable}-made-custom-prototypes)
 - [Expand Richtext]({unstable}-expand-richtext)
 
----
-
 <!--
 <img src="archived/%7B1.0.beta%7D/resources/test.png" width="50" />
 -->
