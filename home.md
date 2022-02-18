@@ -3,9 +3,9 @@
 ---
 
 
-# WELCOME ON PRE-RELEASED VERSION <br>
-![](https://img.shields.io/badge/status:-Candidate_release-informational?style=flat-square&&color=aqua) &nbsp; 
-![](https://img.shields.io/badge/on_run:-Last_checks-informational?style=flat-square&&color=gold)
+# WELCOME <br>
+![](https://img.shields.io/badge/Beta_release_status:-Beta_release_is_out_and_stable-informational?style=flat-square&&color=aqua) &nbsp; 
+![](https://img.shields.io/badge/Official_release_status:-Last_checks-informational?style=flat-square&&color=gold)
 
 
 ---
