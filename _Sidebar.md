@@ -19,19 +19,12 @@
 🧪 unstable ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">🗁</a>
 </b></summary><section><br>
 
-- [1. Welcome]({unstable}-welcome)
-- [2. Understand the project]({unstable}-understand-the-project/)
-- [3. Gutenberg Editor]({unstable}-gutenberg-editor-area)
-  - [3.1 Prototyper elements list]({unstable}-prototype-elements-list)
-  - [3.2 Made custom prototypes]({unstable}-made-custom-prototypes)
-- [4. Expand Richtext]({unstable}-expand-richtext)
-
-## 1. Welcome
-## 2. Understand the project
-## 3. Gutenberg Editor
-  ## 3.1 Prototyper elements list
-  ## 3.2 Made custom prototypes
-## 4. Expand Richtext
+- #### [Welcome]({unstable}-welcome)
+- #### [Understand the project]({unstable}-understand-the-project/)
+- #### [Gutenberg Editor]({unstable}-gutenberg-editor-area)
+  - [Prototyper elements list]({unstable}-prototype-elements-list)
+  - [Made custom prototypes]({unstable}-made-custom-prototypes)
+- #### [4. Expand Richtext]({unstable}-expand-richtext)
 
 
 
