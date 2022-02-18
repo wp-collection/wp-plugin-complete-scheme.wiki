@@ -2,7 +2,7 @@
 
 SUB SIDE TEST!!
 
-![](../{1.0.beta}/puzzle_piece_256.png)
+![](./archived/{1.0.beta}/puzzle_piece_256.png)
 
 
 
