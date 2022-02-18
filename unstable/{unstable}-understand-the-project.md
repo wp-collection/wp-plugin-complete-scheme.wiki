@@ -50,5 +50,3 @@ The files in the first area are the same as the *Flat*, we just changed a name a
 Now you understand roughly what we did here ... you should read the files a little to get enough detail to start more complex steps.
 
 When you're ready ... we'll talk about the system made for gutenberg.
-
-AH ! do you feel ready then?! ok genius ... [go to the next step](02.en.gutenberg-editor-area)!

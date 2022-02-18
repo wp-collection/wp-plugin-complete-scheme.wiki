@@ -2,9 +2,26 @@ Do you like this project? Good! Remember to encourage us in this: <b>click on th
 
 ---
 
+
+
 # The Gutenberg Editor Area
 
 Being purists, minimalists, we didn't want super libraries to manage elements in wordpress, because it's so close to php and web 2.0. For that we preferred to use the standard plain wp libs, which we appreciated and granted us the ability to have easy customizable prototypes ... At least as a compromise, given that, behind our every mistake, almost surprisingly ... there was debugging react (ooook).
+
+However:
+
+- *Do You need to study React*? **NO!**
+- *Do You need a JSX for make this*? **NO!**
+
+All wp libs will bridge all your ideas. Just need to make more pre-selected material produced and to use. This manual will explain how we did it. in a very short time:
+
+- We make load a shortcut wp lib inside a file whit a constants;
+- We make a switch loop for use it in pre-builded concept (prototype);
+- We use it in normal block js and calling all prototypes how a simple function;
+
+Let's take a look under the hood!
+
+
 
 ## - inside the folder for gutenberg
 
@@ -36,7 +53,7 @@ We remind you that each block has many comments, left purposely as a source of g
 
 Let's get it inside.
 
-### - the gutenberg-init.js
+### - the gutenberg-init.js : *a libs shortcuts*
 
 We said in the [file gutenberg-init.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-init.js) have all vars, but being more specific they are the first shortcut from "wordpress library" to "get it quickly". Example without shortcuts:
 
@@ -58,7 +75,7 @@ really better respect the to mutch complicated original declarations.
 
 The assempling of all of this components (exemple tha parts of "card") ,  it's what happens to every function inside the _prototyper_. 
 
-### - into the gutenberg-prototyper.js
+### - into the gutenberg-prototyper.js : *build a prototype*
 
 The [prototyper](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-prototyper.js) has the specific goal of saving a complex constructs made with shortcuts to recall them, in an simple and easily comprehensible way, inside a block (any demo-blablabla.js).
 
@@ -98,7 +115,7 @@ So if, in a block you sentence *"make ('test', {onClick: message=>{ alert (messa
 
 > *A little warning*: **Remember that it is a very bad thing to mix the two creators**. Use the double underscore inside the prototyper and call it with make only inside the js blocks. In short: make your complicated prototype with __ and save it inside the prototyper switch. Call that from make(xxx).
 
-INSIDE PROTOTYPER:
+INSIDE PROTOTYPER LOOP:
 
 ```js
 case 'radiotest' :
@@ -112,7 +129,7 @@ case 'radiotest' :
                     { label: myone , value: 'foo' },
                     { label: mytwo , value: 'bar' },
                 ],
-                onChange: v => params.setActual(v)
+                onChange: data => params.update(data)
            })
 ```
 
@@ -120,16 +137,15 @@ INSIDE THE BLOCK:
 
 ```js
 make('radiotest',{
-    actual:'foo',
-    setActual: refresh => attributes.setAttribute{{ actual:refresh }}
+    actual:'foo', update: data => attributes.setAttribute{{ actual:data }}
 })
 ```
 
-This makes it easier to build complex semantics, write a modificator before native functions, change vars, and get all via actuator outside prototyper as for switching between onChange (native) and setActual (invented).
+This makes it easier to build complex semantics, write a modificator before native functions, change vars, and get all via actuator outside prototyper as for switching between onChange (native) and update (a standardized invented intermediary function).
 
 It's beautiful right? A complex thing becomes a name that prints what it takes. 
 
-### - Make custom your blocks
+### - Make custom your blocks : *use the prototypes*
 
 There are already some "demo-" blocks, we have called them specifically so because they are valid examples but they remain such. To advance you will need to create your own for your plugin. Let's see how.
 
@@ -143,12 +159,13 @@ recordblock(
         icon: 'superhero-alt',
         category: 'scheme-blocks',
         description: 'A demo of simple block.',
+		example: {},
 
         // attributes: { },
 
         edit: props => { return([
 
-            make( 'mydemoname' , {
+            make( 'name_of_prototype_or_html_tag' , {
                 ... your properties attributes
             },[
                 ... and other nested
@@ -158,8 +175,7 @@ recordblock(
 
         save: props => { return (
 
-            make( 'mydemoname' , {
-                saved : true,
+            make( 'name_of_prototype_or_html_tag' , {
                 ...and other props
             },[
                 ...and other nested
@@ -172,7 +188,11 @@ recordblock(
 
 It's obvious that this is the most basic scheme you can have and that the prototyper will give an error on that demo... However, we will need to understand that:
 
+- Whit make we can call every prototype we needs. Technically we can create a prototype directly inside it whit shortcut "__" . 
+
 - The *"recordblock"* is a shortcut that will register the block managed by *"the-plugin-scheme"* which will have the name *"demo-hello-world"*. On the editor menu of gutenberg, under the category registered with the slug *"scheme-blocks"* will appear a [dash icon](https://developer.wordpress.org/resource/dashicons/#superhero-alt) *"superhero-alt"* with a label (the title of block) *"HELLO WORLD!"*. The description, appear on the sidebar editor (whit, again, icon and title).
+
+- *"example"* make a preview of block in gutenberg menu.
 
 - We can observe "the attributes of the block" ([I suggest reading this article](https://reaktiv.co/blog/gutenberg-attributes/))... They are no longer a mandatory element. 
 
@@ -182,7 +202,7 @@ It's obvious that this is the most basic scheme you can have and that the protot
 
 - We can see the "save", similar to first but it's the "final version of saved html output"
 
-> warning: A ) "save:" function not accepct an array; B) "saved:true" is required in element for prototyper.
+> warning: "save:" function not accept return with array;
 
 The list of each element present in the prototyper [is here](en.prototype.elements.list). **We remind you**, because maybe you didn't notice that **prototypes aren't the blocks ... but part of them**. For example ...
 
@@ -236,18 +256,18 @@ make('toolbar',[
 ])
 ```
 
-*and how would you use a modificable text (richtext)[texteditor](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-basic.js#L32-L41)?*
+*and how would you use a modificable text (richtext) [texteditor](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-basic.js#L32-L41)?*
 
 ```js
 make('edit-texts',{
 
-    tagName: 'p',
-    multiline: 'br',
-    className: 'mydemoclasses',
-    allowedFormats: [ 'core/bold', 'core/italic', other ],
+    tag: 'p',
+    breck: 'br',
+    class: 'mydemoclasses',
+    formats: [ 'core/bold', 'core/italic', other ],
     placeholder: 'type anything here',
     value: props.attributes.demo_text,
-    onChange: refresh => { props.setAttributes( { demo_text: refresh } ) },
+    update: data => { props.setAttributes( { demo_text: data } ) },
 
 })
 ```
