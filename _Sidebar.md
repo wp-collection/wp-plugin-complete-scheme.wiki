@@ -25,5 +25,5 @@
 
 ---
 
-[home](../home) ┇ [🔔 warnigs notes](docs/warnings) ┇ [🧻 known bugs](../docs/bugs)
+[home](./home) ┇ [🔔 warnigs](./docs/warnings) ┇ [🧻 known bugs](./docs/bugs)
 
