@@ -15,6 +15,8 @@ All voice is on: [gutenberg-prototyper.js](https://github.com/wordpress-projects
 
 Every prototype in list, exluded wp-interface, have a className, style, id. If you want you can -obviusly- expand whit extra css/html paramas in native file js.
 
+Remember: value and update, where you see that, are requireds. All commented values is optionals.
+
 > Soon we will put the representative images (we understand that it is difficult without). It is a provisional list, it will be updated and correlated. 
 
 
@@ -88,11 +90,7 @@ make('inspector-group --TYPEOFLAYOUT',[ ... ]),
 
 ```js
 make('inspector-grid-4',[
-    make('span', ... ),
-    make('span', ... ),
-    make('span', ... ),
-    make('span', ... ),
-    ...
+    ..., ..., ..., ..., and more
 ]),
 ```
 
@@ -106,18 +104,28 @@ make('inspector-grid-4',[
 
 ```js
 make('inspector-flagbox',{
-    hexcolor:'#f3f4f5',
     icon:'info',
+    hexcolor:'#f3f4f5',
     message: 'this is info demo message',
 }),
 ```
 
 **- inspector-tab**<br>make a hide/show tab content
 
+icon: accept url of backgrounds
+
 ```js
+
+// texticon: '✪',
+// override other types icons for an unicode symbol
+
+// icon; accept other types icons for an unicode symbol
+// override other types icons for an unicode symbol
+
+
 make('inspector-tab',{
     label:' ➜ open color picking',
-    icon: props.attributes.css_textcolor,
+    icon: 'http_url_of_backgrounds' | 'hex_color',
 },[ 
     ...
 ]),
@@ -141,23 +149,27 @@ make('----'),
 
 **- nesting-group**<br>Similar to original gutenberg appender (the +). but customizable. without you can make it.<br>
 
+formats is required in edit.
+
 ```js
 make('nesting-group',{
-    // extra params:
-    // template:[ [ 'core/heading', { placeholder: 'Test Title' } ], ... ],
-    // allowedBlocks:['core/columns','core/heading']
+    formats: 'all' | [ ['core/columns'],[ 'core/heading', { placeholder: 'Test Title' } ], ... ],
 }),
 ```
 
 **- edit-texts**<br>open a rich text customizable section.<br>
 
+tag is required.
+
 ```js
 make('edit-texts',{
-    tagName: 'p',
-    allowedFormats: [yourformats],
-    placeholder:'type anything here',
-    value: props.attributes.demo_text,
-    onChange: data => props.setAttributes( { demo_text: data } ) }
+    tag: 'main_html_tag',
+//  break: 'new_element_tag',
+//  unspace: true  | false,
+//  formats: 'all' | ['core/columns' ,'core/heading', ...],
+//  placeholder:'type anything here',
+    value: props.attributes.prop,
+    update: data => props.setAttributes( { prop: data } ) }
 }),
 ```
 
@@ -168,7 +180,11 @@ All Ui elements is an explicative type of button<br>
 **- ui-textarea**
 
 ```js
-make('ui-textarea',{}),
+make('ui-textarea',{
+//  placeholder: 'write anything here',
+    value: props.attributes.prop,
+    update: data => props.setAttributes( { prop: data } )
+}),
 ```
 
 **- ui-aligner**
@@ -188,30 +204,24 @@ make('ui-btn-group',[ OTHER BUTTONS ]),
 
 **- ui-button**
 
+Button result depend want you want do. It's a trigger. we suggest to start to this and make new prototypes for you intents, infact: data... it's an empty event.
+
 ```js
 make('ui-button',{
-    label:"this is classic button!",
-    onClick: () => alert('hello!')
+//  icon: 'name_of_dash_icon',
+//  label: 'a classic button',
+    value: props.attributes.prop,
+    update: data => {alert('hello world!'), conole.log(data)}
 }),
 ```
 
-**- ui-button --featuredimage**
+**- ui-featuredimage**
+
+It's a demo concept not tested. Displays the button for post covers. An object should return with the image selected in the gallery inside.
 
 ```js
-make('ui-button --featuredimage',{
-    label:"this is featured image button!",
-    onClick: () => alert('demo')
-}),
-```
-
-**- ui-button --iconic**
-
-```js
-make('ui-button --iconic',{
-    icon: 'star-empty',
-    value: 'first',
-    className: props.attributes.test_selected!='first'?'':'is-active',
-    onClick: () => props.setAttributes({ test_selected:'first' })
+make('ui-featuredimage',{
+    update: data =>  {alert('hello world!'), conole.log(data)}
 }),
 ```
 
@@ -219,10 +229,10 @@ make('ui-button --iconic',{
 
 ```js
 make('ui-checkbox',{
-    label:"demo check true false",
-    // help:'if is visible or not (demo)', not raccomended
-    checked: false,
-    onClick: status =>{ props.setAttributes({ demo_value:!!props.attributes.demo_value })}
+//  label:"demo check true false",
+//  help:'if is visible or not (demo)', not raccomended
+    checked: bool,
+    update: data =>{ props.setAttributes({ prop:data })}
 }),
 ```
 
@@ -230,13 +240,13 @@ make('ui-checkbox',{
 
 ```js
 make('ui-radiobox',{
-    selected: 'one',
-    options: [
+    value: a_list_value,
+    list: [
         { label: '- like one', value: 'one' },
         { label: '- like other', value: 'two' },
         { label: '- like anywone', value: 'three' },
     ],
-    onChange: data => props.setAttributes({ actual_value: data })
+    update: data => props.setAttributes({ prop: data })
 }),
 ```
 
@@ -244,17 +254,17 @@ make('ui-radiobox',{
 
 ```js
 make('ui-range',{
-    label:"ranged [50/50]",
-    value: props.attributes.demo_value,
+//  label:"ranged [50/50]",
+    value: number,
     min:-50,
     max:50,
-    step:0.2,
-    marks:[
-        { value: -50, label: 'min' },
-        { value: 0, label: '--', },
-        { value: 50, label: 'max', },
-    ],
-    onChange: data => props.setAttributes({ demo_value: data })
+//  step:0.2,
+//  list:[
+//      { value: -50, label: 'min' },
+//      { value: 0, label: '--', },
+//      { value: 50, label: 'max', },
+//  ],
+    update: data => props.setAttributes({ prop: data })
 }),
 ```
 
@@ -262,7 +272,7 @@ make('ui-range',{
 
 ```js
 make('ui-range-compact',{
-    // equal range
+    // equal of range, but label result inline in inspector
 }),
 ```
 
@@ -270,14 +280,15 @@ make('ui-range-compact',{
 
 ```js
 make('ui-selectbox',{
-    label: "Font size",
-    value: props.attributes.demo_value,
-    multiple:false,
-    options: [
+//  label: "Font size",
+//  multiple: false | true | prop,
+    value: a_list_value,
+    list: [
         { label: 'Big', value: '300' },
         { label: 'Medium', value: '100' },
-        { label: 'Small', value: '50' }],
-    onChange: data => props.setAttributes({ demo_value: data })
+        { label: 'Small', value: '50' }
+    ],
+    update: data => props.setAttributes({ prop: data })
 }),
 ```
 
@@ -285,13 +296,15 @@ make('ui-selectbox',{
 
 ```js
 make('ui-togglebox',{
-    label: 'my label',
-    value: 'm',
-    opts:[
-        { value: 's', label: 'S' },
-        { value: 'm', label: 'M' },
-        { value: 'l', label: 'L' }
-    ]
+//  label: 'my label',
+    value: a_list_value,
+    list:[
+        { label: 'S', value: 's' },
+        { label: 'M', value: 'm' },
+        { label: 'L', value: 'l' }
+    ],
+    update: data => props.setAttributes({ prop: data })
+
 }),
 ```
 
@@ -299,8 +312,8 @@ make('ui-togglebox',{
 
 ```js
 make('ui-switchbox',{
-    status:false,
-    update : data => props.setAttributes({ data_your_status:!!data })
+    status: bool,
+    update : data => props.setAttributes({ prop: data })
 }),
 ```
 
@@ -308,10 +321,10 @@ make('ui-switchbox',{
 
 ```js
 make('ui-color-picker',{
-    disableAlpha: false,
-    value: props.attributes.demo_hex_color,
-    defaultValue: '#000000',
-    onChangeComplete: data => props.setAttributes({ demo_hex_color: data.hex})
+//  alpha: bool,
+//  default: hex_string,
+    value: hex_string,
+    onChangeComplete: data => props.setAttributes({ prop: data})
 }),
 ```
 
@@ -322,10 +335,10 @@ make('ui-color-palette',{
     colors: [
         { name: 'black', color: '#202020' },
         { name: 'white', color: '#ffffff' },
-        { name: 'red', color: '#ff1212' },
+        { name: 'other', color: '#ff1212' },
         ...
     ],
-    onChange: data => props.setAttributes({ demo_hex_color: data})
+    update: data => props.setAttributes({ prop: data})
 })
 ```
 
@@ -333,10 +346,10 @@ make('ui-color-palette',{
 
 ```js
 make('ui-positioner',{
-    setPositionType: data => {props.setAttributes({ css_position_type: data })},
-    setPositionCoord: data => {props.setAttributes({ css_position_coord: data })},
-    actualCoord: props.attributes.css_position_coord,
-    actualType: props.attributes.css_position_type,
+    update_type: data => {props.setAttributes({ css_position_type: data })},
+    update_coord: data => {props.setAttributes({ css_position_coord: data })},
+    coord: props.attributes.css_position_coord,
+    type: props.attributes.css_position_type,
 }),
 ```
 
@@ -360,10 +373,10 @@ make('ui-setmargins', {
 ```js
 make('ui-background',{
     reset: () => props.setAttributes({ css_bkgimage_url:'' }),
-    setCover: () => props.setAttributes({ css_bkgimage_cover:!props.attributes.css_bkgimage_cover }),
-    setRepeat: () => props.setAttributes({ css_bkgimage_repeat:!props.attributes.css_bkgimage_repeat }),
-    setPosition: pos => props.setAttributes({ css_bkgimage_position: pos }),
-    setMedia: media => props.setAttributes({ css_bkgimage_url: media.url, css_bkgimage_id:media.id }),
+    update_cover: () => props.setAttributes({ css_bkgimage_cover:!props.attributes.css_bkgimage_cover }),
+    update_repeat: () => props.setAttributes({ css_bkgimage_repeat:!props.attributes.css_bkgimage_repeat }),
+    update_position: pos => props.setAttributes({ css_bkgimage_position: pos }),
+    update_media: media => props.setAttributes({ css_bkgimage_url: media.url, css_bkgimage_id:media.id }),
     iscover: props.attributes.css_bkgimage_cover,
     isrepeat: props.attributes.css_bkgimage_repeat,
     coord: props.attributes.css_bkgimage_position,
@@ -376,8 +389,8 @@ make('ui-background',{
 
 ```js
 make( 'ui-dropdown', {
-    icon:'editor-insertmore',
-    label:'more'
+    icon: a_dash_icon,
+    label: a_string 
 },[
     [
         { title: 'Up', icon: 'arrow-up', onClick: () => alert( 'up' )},
