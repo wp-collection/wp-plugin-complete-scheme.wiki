@@ -159,7 +159,7 @@ recordblock(
         icon: 'superhero-alt',
         category: 'scheme-blocks',
         description: 'A demo of simple block.',
-		example: {},
+        example: {},
 
         // attributes: { },
 
@@ -237,7 +237,7 @@ make('inspector-tab',{
         alpha: false,
         value: props.attributes.demo_css_color,
         default: '#000000',
-        update: refresh => {props.setAttributes({demo_css_color:refresh.hex})}
+        update: data => {props.setAttributes({demo_css_color:data})}
     })
 ])
 ```
