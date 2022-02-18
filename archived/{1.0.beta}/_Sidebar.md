@@ -9,7 +9,7 @@
 </b></summary><section><br>
 
 - [Welcome](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-welcome)
-- [Understand the project]({../../wp-plugin-complete-scheme/wiki/{1.0.beta}-understand-the-project/)
+- [Understand the project](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-understand-the-project/)
 - [Gutenberg Editor](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-gutenberg-editor-area)
   - [Prototyper elements list](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-prototype-elements-list)
   - [Made custom prototypes](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-made-custom-prototypes)
