@@ -2,7 +2,9 @@
 
 SUB SIDE TEST!!
 
-<img src=../wiki/archived/%7B1.0.beta%7D/test.png" width="120"/>
+
+
+<img width="120" src=../wiki/archived/%7B1.0.beta%7D/test.png" />
 
 
 
