@@ -2,7 +2,7 @@
 
 SUB SIDE TEST!!
 
-![](test.png)
+![](../test.png)
 
 
 
