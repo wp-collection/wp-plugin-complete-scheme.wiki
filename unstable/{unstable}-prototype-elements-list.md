@@ -126,15 +126,14 @@ make('inspector-flagbox',{
 
 **- inspector-tab**<br>make a hide/show tab content
 
-icon: accept url of backgrounds
 
 ```js
 
 // texticon: '✪',
-// override other types icons for an unicode symbol
+// -> override other types icons for an unicode symbol
 
-// icon; accept other types icons for an unicode symbol
-// override other types icons for an unicode symbol
+// icon; image url or color
+// ->  override other types icons for an unicode symbol
 
 
 make('inspector-tab',{
@@ -257,7 +256,7 @@ make('ui-featuredimage',{
 make('ui-checkbox',{
 //  label:"demo check true false",
 //  help:'if is visible or not (demo)', not raccomended
-    checked: bool,
+    value: bool,
     update: data =>{ props.setAttributes({ prop:data })}
 }),
 ```
@@ -350,7 +349,7 @@ make('ui-togglebox',{
 
 ```js
 make('ui-switchbox',{
-    status: bool,
+    value: bool,
     update : data => props.setAttributes({ prop: data })
 }),
 ```
@@ -374,7 +373,7 @@ make('ui-color-picker',{
 
 ```js
 make('ui-color-palette',{
-    colors: [
+    list: [
         { name: 'black', color: '#202020' },
         { name: 'white', color: '#ffffff' },
         { name: 'other', color: '#ff1212' },
