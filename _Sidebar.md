@@ -4,12 +4,12 @@
 📦 1.0-beta ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">🗁</a>
 </b></summary><section><br>
 
-- [Home](../wiki/archived/1_0_beta_home.wiki.md)
-- [Understand the project](../archived/understand-the-project/)
-- [Gutenberg Editor](../archived/gutenberg-editor-area)
-  - [Prototyper elements list](../archived/prototype-elements-list)
-  - [Made custom prototypes](../archived/made-custom-prototypes)
-- [Expand Richtext](../archived/expand-richtext)
+- [Welcome](./archived/{1.0.beta} welcome)
+- [Understand the project](./archived/{1.0.beta} understand-the-project/)
+- [Gutenberg Editor](./archived/{1.0.beta} gutenberg-editor-area)
+  - [Prototyper elements list](./archived/{1.0.beta} prototype-elements-list)
+  - [Made custom prototypes](./archived/{1.0.beta} made-custom-prototypes)
+- [Expand Richtext](./archived/{1.0.beta} expand-richtext)
 
 </section></details>
 
@@ -18,12 +18,11 @@
 <details><summary><b>
 🧪 unstable ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">🗁</a>
 </b></summary><section><br>
-
-Info coming soon...
+- [Welcome](./archived/{unstable} welcome)
 
 </section></details>
 
 ---
 
-[🔔 warnigs notes]() ┇ [🧻 known bugs]() ┇ [extra](../test/hello)
+[home](../index) ┇ [🔔 warnigs notes](./docs/warnings) ┇ [🧻 known bugs](./docs/bugs)
 
