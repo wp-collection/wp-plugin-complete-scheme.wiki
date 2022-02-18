@@ -4,11 +4,7 @@
 
 ---
 
-![](archived/%7B1.0.beta%7D/test.png)
-
-
-https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/wiki/archived/%7B1.0.beta%7D/test.png
-
+<div width="100">![](archived/%7B1.0.beta%7D/test.png = 250x)</div>
 
 
 <details><summary><b>
