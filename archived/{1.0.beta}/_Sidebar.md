@@ -2,7 +2,11 @@
 
 SUB SIDE TEST!!
 
-![](./archived/{1.0.beta}/puzzle_piece_256.png)
+![](test.png)
+
+
+
+https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/wiki/archived/%7B1.0.beta%7D/test.png
 
 
 
