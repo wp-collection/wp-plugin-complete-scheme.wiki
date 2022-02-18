@@ -6,8 +6,7 @@ Do you like this project? Good! Remember to encourage us in this: <b>click on th
 
 ---
 
-!!! WARNING !!! THIS FILE IS IN UPDATE AND IS COMPLETELY WRONG! YOU SEE A WRONG FILE! PLEASE, WAIT 2H
-
+<br>
 
 Very briefly: This is the list of what we have done so far as usable prototypes.
 
@@ -18,7 +17,6 @@ Every prototype in list, exluded wp-interface, have a className, style, id. If y
 Remember: value and update, where you see that, are requireds. All commented values is optionals.
 
 > Soon we will put the representative images (we understand that it is difficult without). It is a provisional list, it will be updated and correlated. 
-
 
 <br><br>
 
@@ -38,7 +36,7 @@ generete main toolbar section. without you can make it.
 make('toolbar',[ ... ]),
 ```
 
-<br><br>
+<br>
 
 **- toolbar-group**<br>
 
