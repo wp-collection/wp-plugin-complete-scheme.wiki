@@ -1,4 +1,4 @@
-Do you like this project? Good! Remember to encourage us in this: <b>click on the ★ above this page and follow</b>
+Do you like this project? <b>click on the ★ on this page</b>
 
 ---
 
