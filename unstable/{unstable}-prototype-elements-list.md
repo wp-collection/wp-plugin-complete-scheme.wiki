@@ -20,7 +20,7 @@ Remember: value and update, where you see that, are requireds. All commented val
 > Soon we will put the representative images (we understand that it is difficult without). It is a provisional list, it will be updated and correlated. 
 
 
-<br>
+<br><br>
 
 **- editor**<br>generete the editor block, it's good role use it for open your main block content.
 
@@ -28,7 +28,7 @@ Remember: value and update, where you see that, are requireds. All commented val
 make('editor', [ ... ]),
 ```
 
-<br>
+<br><br>
 
 **- toolbar**<br>
 
@@ -38,7 +38,7 @@ generete main toolbar section. without you can make it.
 make('toolbar',[ ... ]),
 ```
 
-<br>
+<br><br>
 
 **- toolbar-group**<br>
 
@@ -58,7 +58,7 @@ make('toolbar-tab',{
 ]),
 ```
 
-<br>
+<br><br>
 
 **- inspector**<br>open an inspector section. without you can make it.
 
@@ -66,17 +66,23 @@ make('toolbar-tab',{
 make('inspector',[ ... ]),
 ```
 
+<br>
+
 **- inspector-container**<br>generete a main group of inspector. It's a good role use it at least once<br>
 
 ```js
 make('inspector-container','YOUR TITLE:',[ ... ]),
 ```
 
+<br>
+
 **- inspector-banner**<br>simple wided image load inside inspector.
 
 ```js
 make('inspector-banner',{src:'https://....jpg'}),
 ```
+
+<br>
 
 **- inspector-group**<br>a group of standard aligned elments<br>
 
@@ -86,6 +92,8 @@ make('inspector-group --TYPEOFLAYOUT',[ ... ]),
 
   inspector-group **--aligned**<br>  it's inline elements layout;<br>  inspector-group **--justified**<br>  a group whit justified elements;<br>  inspector-group **--wide**<br>  a group with wided (a line by line) elements;<br>
 
+<br>
+
 **- inspector-grid-2, 3, 4, 5, 6**<br>make a group with in grid elements
 
 ```js
@@ -94,11 +102,15 @@ make('inspector-grid-4',[
 ]),
 ```
 
+<br>
+
 **- inspector-card**<br>make a card with contents
 
 ```js
   make('inspector-card','my card header',[ ... ]),
 ```
+
+<br>
 
 **- inspector-flagbox**<br>make a flag with a message
 
@@ -109,6 +121,8 @@ make('inspector-flagbox',{
     message: 'this is info demo message',
 }),
 ```
+
+<br>
 
 **- inspector-tab**<br>make a hide/show tab content
 
@@ -145,7 +159,7 @@ make('===='),
 make('----'),
 ```
 
-<br>
+<br><br>
 
 **- nesting-group**<br>Similar to original gutenberg appender (the +). but customizable. without you can make it.<br>
 
@@ -156,6 +170,8 @@ make('nesting-group',{
     formats: 'all' | [ ['core/columns'],[ 'core/heading', { placeholder: 'Test Title' } ], ... ],
 }),
 ```
+
+<br><br>
 
 **- edit-texts**<br>open a rich text customizable section.<br>
 
@@ -173,7 +189,7 @@ make('edit-texts',{
 }),
 ```
 
-<br>
+<br><br>
 
 All Ui elements is an explicative type of button<br>
 
@@ -187,20 +203,26 @@ make('ui-textarea',{
 }),
 ```
 
+<br>
+
 **- ui-aligner**
 
 ```js
 make('ui-aligner',{
-    value: props.attributes.css_textalign,
-    onChange: data => props.setAttributes( { css_textalign: data }),
+    value: 'left',
+    update: data => props.setAttributes( { prop: data }),
 }),
 ```
+
+<br>
 
 **- ui-btn-group**
 
 ```js
 make('ui-btn-group',[ OTHER BUTTONS ]),
 ```
+
+<br>
 
 **- ui-button**
 
@@ -215,6 +237,8 @@ make('ui-button',{
 }),
 ```
 
+<br>
+
 **- ui-featuredimage**
 
 It's a demo concept not tested. Displays the button for post covers. An object should return with the image selected in the gallery inside.
@@ -224,6 +248,8 @@ make('ui-featuredimage',{
     update: data =>  {alert('hello world!'), conole.log(data)}
 }),
 ```
+
+<br>
 
 **- ui-checkbox**
 
@@ -235,6 +261,8 @@ make('ui-checkbox',{
     update: data =>{ props.setAttributes({ prop:data })}
 }),
 ```
+
+<br>
 
 **- ui-radiobox**
 
@@ -249,6 +277,8 @@ make('ui-radiobox',{
     update: data => props.setAttributes({ prop: data })
 }),
 ```
+
+<br>
 
 **- ui-range**
 
@@ -268,6 +298,8 @@ make('ui-range',{
 }),
 ```
 
+<br>
+
 **- ui-range-compact**
 
 ```js
@@ -275,6 +307,8 @@ make('ui-range-compact',{
     // equal of range, but label result inline in inspector
 }),
 ```
+
+<br>
 
 **- ui-selectbox**
 
@@ -292,6 +326,8 @@ make('ui-selectbox',{
 }),
 ```
 
+<br>
+
 **- ui-togglebox**
 
 ```js
@@ -308,6 +344,8 @@ make('ui-togglebox',{
 }),
 ```
 
+<br>
+
 **- ui-switchbox**
 
 ```js
@@ -316,6 +354,8 @@ make('ui-switchbox',{
     update : data => props.setAttributes({ prop: data })
 }),
 ```
+
+<br>
 
 **- ui-color-picker**
 
@@ -327,6 +367,8 @@ make('ui-color-picker',{
     onChangeComplete: data => props.setAttributes({ prop: data})
 }),
 ```
+
+<br>
 
 **- ui-color-palette**
 
@@ -342,6 +384,8 @@ make('ui-color-palette',{
 })
 ```
 
+<br>
+
 **- ui-positioner**
 
 ```js
@@ -352,6 +396,8 @@ make('ui-positioner',{
     type: props.attributes.css_position_type,
 }),
 ```
+
+<br>
 
 **- ui-setmargins**
 
@@ -367,6 +413,8 @@ make('ui-setmargins', {
     }
 }),
 ```
+
+<br>
 
 **- ui-background**
 
@@ -384,6 +432,8 @@ make('ui-background',{
     id: props.attributes.css_bkgimage_id
 })
 ```
+
+<br>
 
 **- ui-dropdown**
 
