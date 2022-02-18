@@ -2,7 +2,7 @@
 
 SUB SIDE TEST!!
 
-![](../%7B1.0.beta%7D/test.png)
+<img src=../wiki/archived/%7B1.0.beta%7D/test.png" width="120"/>
 
 
 
