@@ -46,7 +46,7 @@ make('edit-texts',{
 
 the question is *"where do I find and how do I build those custom"*? Easy, inside:
 
-./required/gutenberg-editor/js/**[gutenberg-richcollection.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-richcollection.js)**
+./required/gutenberg-editor/js/**[gutenberg-richcollection.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-richcollection.js)**
 
 It's a collection of richtext modifiers. A bit like it was an exclusive prototype and register for this purpose. 
 

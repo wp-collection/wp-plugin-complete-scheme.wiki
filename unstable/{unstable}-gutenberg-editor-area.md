@@ -26,7 +26,7 @@ Let's take a look under the hood!
 ## - inside the folder for gutenberg
 
 As we anticipated, the gutenberg section is divided between the plugin and the editor.
-Editor elements are loaded from the [index_gutenberg_blocks.php](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/index_gutenberg_blocks.php) file
+Editor elements are loaded from the [index_gutenberg_blocks.php](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/index_gutenberg_blocks.php) file
 
 We can practically see that in these first three lines:
 
@@ -47,7 +47,7 @@ What's up? It's simple... That first 3 files are respectively:
 
 - in end have the gutenberg rich text bar expansions, so you won't be satisfied with just bold or italic
 
-Immediately after we will queue the created blocks (which here all start with demo- and end with an obvious nameofblock.js) and then the general css that tries to correct the various adjustments necessary to the new features. We recommend that you build extra css for your stuff and add a specific one for alignments, present in [this extra repository asset](https://github.com/wordpress-projects-station/wp-gutenberg-boxalign-css/blob/main/boxaligns.css).
+Immediately after we will queue the created blocks (which here all start with demo- and end with an obvious nameofblock.js) and then the general css that tries to correct the various adjustments necessary to the new features. We recommend that you build extra css for your stuff and add a specific one for alignments, present in [this extra repository asset](https://github.com/wordpress-projects-station/wp-gutenberg-boxalign-css/blob/unstable/boxaligns.css).
 
 We remind you that each block has many comments, left purposely as a source of general study with which to deepen the topics covered but, I know ... you want to understand more .... and you want it now.
 
@@ -55,7 +55,7 @@ Let's get it inside.
 
 ### - the gutenberg-init.js : *a libs shortcuts*
 
-We said in the [file gutenberg-init.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-init.js) have all vars, but being more specific they are the first shortcut from "wordpress library" to "get it quickly". Example without shortcuts:
+We said in the [file gutenberg-init.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-init.js) have all vars, but being more specific they are the first shortcut from "wordpress library" to "get it quickly". Example without shortcuts:
 
 ```js
 wp.element.createElement ( wp.components.Card ,{},[ wp.element.createElement ( wp.components.CardHeader ,{...}, otherparams), otherwpcomponentsblablabla ])
@@ -77,7 +77,7 @@ The assempling of all of this components (exemple tha parts of "card") ,  it's w
 
 ### - into the gutenberg-prototyper.js : *build a prototype*
 
-The [prototyper](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-prototyper.js) has the specific goal of saving a complex constructs made with shortcuts to recall them, in an simple and easily comprehensible way, inside a block (any demo-blablabla.js).
+The [prototyper](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-prototyper.js) has the specific goal of saving a complex constructs made with shortcuts to recall them, in an simple and easily comprehensible way, inside a block (any demo-blablabla.js).
 
 So: **A prototype isn't a block... it's a pre assembled component.**
 
@@ -196,7 +196,7 @@ It's obvious that this is the most basic scheme you can have and that the protot
 
 - We can observe "the attributes of the block" ([I suggest reading this article](https://reaktiv.co/blog/gutenberg-attributes/))... They are no longer a mandatory element. 
 
-  Basically, if you haven't particular needs or don't need a default value, each attribute can be define it directly in the element creation. You don't need to declaration nothing in the head. *This is true for all, except for the RichText (edit-texts in prototyper)... which, for reasons unknown to us, needs to ALWAYS define*, that its content is a string or gutenberg not read its contents inside the editor. A complex usage example is within the block:  [demo-usingproperties.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-usingproperties.js#L44-L87)
+  Basically, if you haven't particular needs or don't need a default value, each attribute can be define it directly in the element creation. You don't need to declaration nothing in the head. *This is true for all, except for the RichText (edit-texts in prototyper)... which, for reasons unknown to us, needs to ALWAYS define*, that its content is a string or gutenberg not read its contents inside the editor. A complex usage example is within the block:  [demo-usingproperties.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-usingproperties.js#L44-L87)
 
 - Then we see the "edit" function object that creates the editable block in the editor. We, here, will use the prototyper or the classes directly to prototype something (we'll see later)
 
@@ -206,7 +206,7 @@ It's obvious that this is the most basic scheme you can have and that the protot
 
 The list of each element present in the prototyper [is here]({unstable}-prototype-elements-list). **We remind you**, because maybe you didn't notice that **prototypes aren't the blocks ... but part of them**. For example ...
 
-*how can i add on [inspector an elements](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-boxes.js#L28-L219)?*
+*how can i add on [inspector an elements](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-boxes.js#L28-L219)?*
 
 ```js
 make('inspector',[
@@ -242,7 +242,7 @@ make('inspector-tab',{
 ])
 ```
 
-*and a [toolbar for a box](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-boxes.js#L28-L219)?*
+*and a [toolbar for a box](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-boxes.js#L28-L219)?*
 
 ```js
 make('toolbar',[
@@ -256,7 +256,7 @@ make('toolbar',[
 ])
 ```
 
-*and how would you use a modificable text (richtext) [texteditor](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-basic.js#L32-L41)?*
+*and how would you use a modificable text (richtext) [texteditor](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-basic.js#L32-L41)?*
 
 ```js
 make('edit-texts',{
@@ -276,8 +276,8 @@ At this poit you have two shured questions:
 
 - and how can i add [prototypes]({unstable}-made-custom-prototypes)?
 
-- and how can i add elments on [text richeditor toolbar](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L1-L150)?
+- and how can i add elments on [text richeditor toolbar](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L1-L150)?
 
 I suggest to expand your notions for make custom prototypes. In alternative:
 
-When you use a *edit-texts* we add a toolbar in automatic and set inside the formats but for expand it, for exemple whit a underline ([see this exemple](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L8-L40)), you need make a collection of modificator. [See next post]({unstable}-expand-richtext).
+When you use a *edit-texts* we add a toolbar in automatic and set inside the formats but for expand it, for exemple whit a underline ([see this exemple](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L8-L40)), you need make a collection of modificator. [See next post]({unstable}-expand-richtext).
