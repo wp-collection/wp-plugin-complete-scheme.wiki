@@ -4,7 +4,11 @@
 
 ---
 
-<div width="100">![](archived/%7B1.0.beta%7D/test.png = 250x)</div>
+<div width="100">
+
+	![](archived/%7B1.0.beta%7D/test.png = 250x)
+
+</div>
 
 
 <details><summary><b>
