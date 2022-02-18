@@ -1,7 +1,7 @@
 <br>
 
 
-SUB SIDE TEST
+SUB SIDE TEST!!
 
 <details><summary><b>
 📦 1.0-beta ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">🗁</a>
