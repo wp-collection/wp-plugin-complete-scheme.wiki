@@ -14,7 +14,3 @@
 - [Expand Richtext](../../wp-plugin-complete-scheme/wiki/{1.0.beta}-expand-richtext)
 
 ---
-
-<!--
-<img src="archived/%7B1.0.beta%7D/resources/test.png" width="50" />
--->
