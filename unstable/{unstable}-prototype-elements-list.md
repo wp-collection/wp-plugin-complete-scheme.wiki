@@ -6,11 +6,17 @@ Do you like this project? Good! Remember to encourage us in this: <b>click on th
 
 ---
 
+!!! WARNING !!! THIS FILE IS IN UPDATE AND IS COMPLETELY WRONG! YOU SEE A WRONG FILE! PLEASE, WAIT 2H
+
+
 Very briefly: This is the list of what we have done so far as usable prototypes.
 
 All voice is on: [gutenberg-prototyper.js](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/unstable/the-plugin-scheme/required/gutenberg-editor/js/gutenberg-prototyper.js) and used in all [demo blocks](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable/the-plugin-scheme/required/gutenberg-editor/js).
 
+Every prototype in list, exluded wp-interface, have a className, style, id. If you want you can -obviusly- expand whit extra css/html paramas in native file js.
+
 > Soon we will put the representative images (we understand that it is difficult without). It is a provisional list, it will be updated and correlated. 
+
 
 <br>
 
