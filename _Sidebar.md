@@ -5,7 +5,7 @@
 </b></summary><section><br>
 
 - [Welcome]({1.0.beta}-welcome)
-- [Understand the project]({1.0.beta}-understand-the-project/)
+- [Understand the project]({1.0.beta}-understand-the-project)
 - [Gutenberg Editor]({1.0.beta}-gutenberg-editor-area)
   - [Prototyper elements list]({1.0.beta}-prototype-elements-list)
   - [Made custom prototypes]({1.0.beta}-made-custom-prototypes)

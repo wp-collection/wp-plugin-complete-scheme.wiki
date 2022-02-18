@@ -3,8 +3,7 @@
 ---
 
 
-
-# Hello! Welcome in this wiki docs
+# WELCOME ON PRE-RELEASED VERSION
 
 ---
 
@@ -19,7 +18,6 @@ First of all... what is this?
 - Set new custom blocks whit customizable prototyper
 - Add Themes supports snippets
 - Expand all possible snippets whit your idea...
-
 
 
 Sayed this, in this space you will find most of the information necessary to understand and use the stable and unstable released material.
@@ -37,3 +35,4 @@ It's important to understand immediately that everything you see is free but ...
 
 
 Remember to read the [licence](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/LICENSE)
+
