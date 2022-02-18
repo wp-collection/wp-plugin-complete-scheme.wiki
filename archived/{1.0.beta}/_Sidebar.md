@@ -4,9 +4,9 @@
 
 ---
 
-![](archived/%7B1.0.beta%7D/test.png | width=50)
+![](archived/%7B1.0.beta%7D/test.png)
 
-<img src="archived/%7B1.0.beta%7D/test.png" width="50" />
+<img src="../archived/%7B1.0.beta%7D/test.png" width="50" />
 
 
 <details><summary><b>
