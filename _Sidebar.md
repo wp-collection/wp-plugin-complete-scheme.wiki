@@ -2,7 +2,7 @@
 
 <details><summary><b>
 📦 1.0-beta ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/v1.0-beta" target="_blank">🗁</a>
-</b></summary><section>
+</b></summary><section><br>
 
 - [Welcome]({1.0.beta}-welcome)
 - [Understand the project]({1.0.beta}-understand-the-project)
@@ -17,7 +17,7 @@
 
 <details><summary><b>
 🧪 unstable ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">🗁</a>
-</b></summary><section>
+</b></summary><section><br>
 
 - [Welcome]({unstable}-welcome)
 - [Understand the project]({unstable}-understand-the-project/)
@@ -25,8 +25,6 @@
   - [Prototyper elements list]({unstable}-prototype-elements-list)
   - [Made custom prototypes]({unstable}-made-custom-prototypes)
 - [Expand Richtext]({unstable}-expand-richtext)
-
-<br>
 
 </section></details>
 
