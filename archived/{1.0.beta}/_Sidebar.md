@@ -19,16 +19,3 @@
 </section></details>
 
 ---
-
-<details><summary><b>
-🧪 unstable ︲ <a href="https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/tree/unstable">🗁</a>
-</b></summary><section><br>
-
-Info coming soon...
-
-</section></details>
-
----
-
-[🔔 warnigs notes]() ┇ [🧻 known bugs]() ┇ [extra](../test/hello)
-
