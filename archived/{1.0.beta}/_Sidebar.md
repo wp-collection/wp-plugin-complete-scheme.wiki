@@ -2,7 +2,7 @@
 
 SUB SIDE TEST!!
 
-![](https://elearnit.net/jfiles/images/icons/puzzle_piece_256.png)
+![](../{1.0.beta}/puzzle_piece_256.png)
 
 
 
