@@ -204,7 +204,7 @@ It's obvious that this is the most basic scheme you can have and that the protot
 
 > warning: "save:" function not accept return with array;
 
-The list of each element present in the prototyper [is here](en.prototype.elements.list). **We remind you**, because maybe you didn't notice that **prototypes aren't the blocks ... but part of them**. For example ...
+The list of each element present in the prototyper [is here]({unstable}-prototype-elements-list). **We remind you**, because maybe you didn't notice that **prototypes aren't the blocks ... but part of them**. For example ...
 
 *how can i add on [inspector an elements](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-boxes.js#L28-L219)?*
 
@@ -274,10 +274,10 @@ make('edit-texts',{
 
 At this poit you have two shured questions:
 
-- and how can i add [prototypes](en.made.custom.prototypes)?
+- and how can i add [prototypes]({unstable}-made-custom-prototypes)?
 
 - and how can i add elments on [text richeditor toolbar](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L1-L150)?
 
 I suggest to expand your notions for make custom prototypes. In alternative:
 
-When you use a *edit-texts* we add a toolbar in automatic and set inside the formats but for expand it, for exemple whit a underline ([see this exemple](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L8-L40)), you need make a collection of modificator. [See next post](03.en.expand-richtext).
+When you use a *edit-texts* we add a toolbar in automatic and set inside the formats but for expand it, for exemple whit a underline ([see this exemple](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/blob/main/the-plugin-scheme/required/gutenberg-editor/js/demo-toolbar-texts.js#L8-L40)), you need make a collection of modificator. [See next post]({unstable}-expand-richtext).

@@ -2,7 +2,7 @@
 
 # Create your prototypes
 
-We study how make a block whit prototypes [here](02.en.gutenberg-editor-area), but: "how can i made a custom prototypes?".
+We study how make a block whit prototypes [here]({unstable}-gutenberg-editor-area), but: "how can i made a custom prototypes?".
 
 For make a new prototype from stretch we can test it directly inside a block with all lib shortcuts (or without):
 
@@ -14,7 +14,8 @@ recordblock(
         icon: 'superhero-alt',
         category: 'scheme-blocks',
         description: 'A demo of simple block.',
-
+		example: {},
+        
         // in this case we want a "default", so, declare a attribute
         attributes: { 
             css_hide_box:{ default: false }
@@ -25,7 +26,7 @@ recordblock(
             __ ( 'div' , {className:'wp-block-prototyped'},[
                 __ ( 'div' , {
                     style : { 'display': attributes.css_hide_box?'none':'block'},
-                    onClick: refresh => attributes.setAttribute({css_hide_box:!!attributes.css_hide_box})
+                    onClick: () => attributes.setAttribute({css_hide_box:!attributes.css_hide_box})
                 },'helloooo')
             ])
 
@@ -33,10 +34,7 @@ recordblock(
 
         save: props => { return (
 
-            __( 'div' , {
-                saved : true,
-                style : { 'display': attributes.css_hide_box?'none':'block'},
-            },'helloooo')
+            __( 'div' , { style : { 'display': attributes.css_hide_box?'none':'block'} },'helloooo')
 
         )},
 
@@ -52,7 +50,7 @@ case 'hideshow' :
     return __ ( 'div', _blockdata({
                 className:'my-box-hide-show',
                 style:{ 'display': params.status?'none':'block'},
-                onClick: () => params.update(!!params.status)
+                onClick: () => params.update(!params.status)
            }),nested) 
 ```
 
@@ -70,6 +68,7 @@ recordblock(
         icon: 'superhero-alt',
         category: 'scheme-blocks',
         description: 'A demo of simple block.',
+		example: {},
 
         attributes: { 
             box_status:{ default: false }
@@ -90,14 +89,13 @@ recordblock(
 
         save: props => { return (
 
-            make( 'hideshow',{
-                saved : true,
-                style:{ 'display':params.visibility?'none':'block'}
-            },[ make( 'p', {saved:true}, 'helloooo') ])
+            make( 'hideshow',{ style:{ 'display':params.visibility?'none':'block'} },[ 
+                make( 'p', {saved:true}, 'helloooo')
+            ])
 
         )},
 
     });
 ```
 
-all done! (or you want expand it with an icon? it's your turn.)
+all done! (or you want expand it with an icon? it's your turn.
