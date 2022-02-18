@@ -1,8 +1,10 @@
 <br>
-**[⇠ return home](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/wiki)**
+[**⇠ return home**](https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/wiki)
+
+---
 
 
-<img width="120" src=../../wiki/archived/{1.0.beta}/test.png" />
+<img width="120" src=../archived/%7B1.0.beta%7D/test.png" />
 
 
 https://github.com/wordpress-projects-station/wp-plugin-complete-scheme/wiki/archived/%7B1.0.beta%7D/test.png
