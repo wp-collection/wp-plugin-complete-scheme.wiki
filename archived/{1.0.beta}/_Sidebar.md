@@ -4,7 +4,7 @@ SUB SIDE TEST!!
 
 
 
-<img width="120" src=../wiki/archived/%7B1.0.beta%7D/test.png" />
+<img width="120" src=./archived/%7B1.0.beta%7D/test.png" />
 
 
 
