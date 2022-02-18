@@ -234,10 +234,10 @@ make('inspector-tab',{
     icon: props.attributes.demo_css_color,
 },[
     make('ui-color-picker',{
-        disableAlpha: false,
+        alpha: false,
         value: props.attributes.demo_css_color,
-        defaultValue: '#000000',
-        onChangeComplete: refresh => {props.setAttributes({demo_css_color:refresh.hex})}
+        default: '#000000',
+        update: refresh => {props.setAttributes({demo_css_color:refresh.hex})}
     })
 ])
 ```
@@ -262,7 +262,7 @@ make('toolbar',[
 make('edit-texts',{
 
     tag: 'p',
-    breck: 'br',
+    break: 'br',
     class: 'mydemoclasses',
     formats: [ 'core/bold', 'core/italic', other ],
     placeholder: 'type anything here',

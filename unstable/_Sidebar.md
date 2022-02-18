@@ -9,7 +9,7 @@
 > this is under costruction, pre release unstable asset.
 
 - [Welcome]({unstable}-welcome)
-- [Understand the project]({unstable}-understand-the-project/)
+- [Understand the project]({unstable}-understand-the-project)
 - [Gutenberg Editor]({unstable}-gutenberg-editor-area)
   - [Prototyper elements list]({unstable}-prototype-elements-list)
   - [Made custom prototypes]({unstable}-made-custom-prototypes)
